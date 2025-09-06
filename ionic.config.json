@@ -1,0 +1,7 @@
+{
+  "name": "avalform",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
