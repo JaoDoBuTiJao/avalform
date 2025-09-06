@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      Carteirinha de Aluno
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -14,7 +14,15 @@
   </ion-header>
 
   <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <ion-avatar style="width: 100.5%; height: 100.5%;">
+      <img alt="Silhouette of a person's head" src="../../assets/icon/Captura de tela 2025-09-05 190144.png" />
+    </ion-avatar>
+    <ion-item>
+      <ion-label>
+        <h1>João Victor da Silva Souza</h1>
+        <p>[PAS23103] (2025-2-PAS23103-CG-ADS0301N)</p>
+      </ion-label>
+    </ion-item>
+    <ion-button [routerLink]="['/sobre']" color="medium">Sobre</ion-button>
   </div>
 </ion-content>

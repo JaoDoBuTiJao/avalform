@@ -1,0 +1,30 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Sobre mim
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Sobre</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div id="container">
+      <ion-avatar style="width: 100.5%; height: 100.5%;">
+        <img alt="Silhouette of a person's head" src="../../assets/icon/Captura de tela 2025-09-05 190144.png" />
+      </ion-avatar>
+      <ion-item>
+        <ion-label>
+          <p>
+            Olá! Me chamo João Victor tenho 23 anos e sou estudante do curso Análise e desenvolvimento de sistemas na insituição UNISUAM,
+             nesse momento estou estudando sobre aplicações mobile com o uso de angular e ionic.
+          </p>
+        </ion-label>
+      </ion-item>
+      <ion-button [routerLink]="['/home']" color="medium">Voltar</ion-button>
+  </div>
+</ion-content>
